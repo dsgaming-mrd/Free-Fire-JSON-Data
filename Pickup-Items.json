@@ -2867,6 +2867,138 @@
         {
           "id": 999055,
           "name": "M7 Extreme Recoil Test"
+        },
+        {
+          "id": 999057,
+          "name": "SeaGull Low Recoil Fast Return Test"
+        },
+        {
+          "id": 999064,
+          "name": "AC80 999057 Recoil Test"
+        },
+        {
+          "id": 999058,
+          "name": "SeaGull Fast Reload Test"
+        },
+        {
+          "id": 999059,
+          "name": "SeaGull Single-Round Reload Test"
+        },
+        {
+          "id": 30815,
+          "name": "Bizon"
+        },
+        {
+          "id": 30816,
+          "name": "AN94"
+        },
+        {
+          "id": 30817,
+          "name": "AK"
+        },
+        {
+          "id": 30818,
+          "name": "Groza"
+        },
+        {
+          "id": 30819,
+          "name": "UMP"
+        },
+        {
+          "id": 30820,
+          "name": "Kingfisher"
+        },
+        {
+          "id": 30821,
+          "name": "M7"
+        },
+        {
+          "id": 30822,
+          "name": "MAG-7"
+        },
+        {
+          "id": 30823,
+          "name": "M1887"
+        },
+        {
+          "id": 30824,
+          "name": "AWM"
+        },
+        {
+          "id": 30825,
+          "name": "PARAFAL"
+        },
+        {
+          "id": 30826,
+          "name": "MP40"
+        },
+        {
+          "id": 30827,
+          "name": "M82B"
+        },
+        {
+          "id": 30828,
+          "name": "Thompson"
+        },
+        {
+          "id": 31201,
+          "name": "AUG"
+        },
+        {
+          "id": 31202,
+          "name": "MAC10"
+        },
+        {
+          "id": 31203,
+          "name": "M4A1"
+        },
+        {
+          "id": 31204,
+          "name": "M14"
+        },
+        {
+          "id": 31205,
+          "name": "SCAR"
+        },
+        {
+          "id": 31206,
+          "name": "M60"
+        },
+        {
+          "id": 31207,
+          "name": "M1014"
+        },
+        {
+          "id": 31208,
+          "name": "MP5"
+        },
+        {
+          "id": 31209,
+          "name": "Winchester"
+        },
+        {
+          "id": 31210,
+          "name": "M24"
+        },
+        {
+          "id": 31211,
+          "name": "M1887"
+        },
+        {
+          "id": 31212,
+          "name": "UMP"
+        },
+        {
+          "id": 31213,
+          "name": "Vector"
+        },
+        {
+          "id": 31214,
+          "name": "Crossbow"
+        },
+        {
+          "id": 31215,
+          "name": "VSS"
         }
       ]
     },
@@ -3779,6 +3911,30 @@
         {
           "id": 30096,
           "name": "4x Scope"
+        },
+        {
+          "id": 655,
+          "name": "Frost Weapon Module"
+        },
+        {
+          "id": 656,
+          "name": "Classic Weapon Module"
+        },
+        {
+          "id": 657,
+          "name": "Classic Weapon Module"
+        },
+        {
+          "id": 658,
+          "name": "Classic Weapon Module"
+        },
+        {
+          "id": 659,
+          "name": "Classic Weapon Module"
+        },
+        {
+          "id": 660,
+          "name": "Frost Weapon Module"
         }
       ]
     },
@@ -4473,6 +4629,14 @@
         {
           "id": 906003,
           "name": "Smoke Grenade"
+        },
+        {
+          "id": 2509,
+          "name": "Portable Launch Pad"
+        },
+        {
+          "id": 2508,
+          "name": "Gloo Wall"
         }
       ]
     },
@@ -8411,6 +8575,358 @@
         {
           "id": 8885645,
           "name": "Skill: Morse"
+        },
+        {
+          "id": 2013,
+          "name": "Folding Wings"
+        },
+        {
+          "id": 2014,
+          "name": "Folding Wings"
+        },
+        {
+          "id": 9026,
+          "name": "Jammer"
+        },
+        {
+          "id": 9027,
+          "name": "Shield Skill"
+        },
+        {
+          "id": 9028,
+          "name": "Tracking Skill"
+        },
+        {
+          "id": 9029,
+          "name": "Copy Skill"
+        },
+        {
+          "id": 120030,
+          "name": "Rasenshuriken"
+        },
+        {
+          "id": 121030,
+          "name": "Rasenshuriken"
+        },
+        {
+          "id": 122030,
+          "name": "Rasenshuriken (1 Use)"
+        },
+        {
+          "id": 120100,
+          "name": "Dance of the Shikigami"
+        },
+        {
+          "id": 121100,
+          "name": "Dance of the Shikigami"
+        },
+        {
+          "id": 122100,
+          "name": "Dance of the Shikigami (1 Use)"
+        },
+        {
+          "id": 120200,
+          "name": "Dance of the Shikigami"
+        },
+        {
+          "id": 121200,
+          "name": "Dance of the Shikigami"
+        },
+        {
+          "id": 122200,
+          "name": "Dance of the Shikigami (1 Use)"
+        },
+        {
+          "id": 120101,
+          "name": "Amaterasu"
+        },
+        {
+          "id": 121101,
+          "name": "Amaterasu"
+        },
+        {
+          "id": 122101,
+          "name": "Amaterasu (1 Use)"
+        },
+        {
+          "id": 120201,
+          "name": "Amaterasu"
+        },
+        {
+          "id": 121201,
+          "name": "Amaterasu"
+        },
+        {
+          "id": 122201,
+          "name": "Amaterasu (1 Use)"
+        },
+        {
+          "id": 120112,
+          "name": "Explosive Clay"
+        },
+        {
+          "id": 121112,
+          "name": "Explosive Clay"
+        },
+        {
+          "id": 122112,
+          "name": "Explosive Clay (1 Use)"
+        },
+        {
+          "id": 120212,
+          "name": "Explosive Clay"
+        },
+        {
+          "id": 121212,
+          "name": "Explosive Clay"
+        },
+        {
+          "id": 122212,
+          "name": "Explosive Clay (1 Use)"
+        },
+        {
+          "id": 120103,
+          "name": "Universal Pull"
+        },
+        {
+          "id": 121103,
+          "name": "Universal Pull"
+        },
+        {
+          "id": 122103,
+          "name": "Universal Pull (1 Use)"
+        },
+        {
+          "id": 120203,
+          "name": "Universal Pull"
+        },
+        {
+          "id": 121203,
+          "name": "Universal Pull"
+        },
+        {
+          "id": 122203,
+          "name": "Universal Pull (1 Use)"
+        },
+        {
+          "id": 120104,
+          "name": "Water Style: Shark Bite"
+        },
+        {
+          "id": 121104,
+          "name": "Water Style: Shark Bite"
+        },
+        {
+          "id": 122104,
+          "name": "Water Style: Shark Bite (1 Use)"
+        },
+        {
+          "id": 120204,
+          "name": "Water Style: Shark Bite"
+        },
+        {
+          "id": 121204,
+          "name": "Water Style: Shark Bite"
+        },
+        {
+          "id": 122204,
+          "name": "Water Style: Shark Bite (1 Use)"
+        },
+        {
+          "id": 19017,
+          "name": "Snowy Lamp 1"
+        },
+        {
+          "id": 19018,
+          "name": "Snowy Stone Pile"
+        },
+        {
+          "id": 19019,
+          "name": "Snowy Well"
+        },
+        {
+          "id": 19020,
+          "name": "Snowy Wood Chair"
+        },
+        {
+          "id": 19021,
+          "name": "Snowman"
+        },
+        {
+          "id": 19022,
+          "name": "Snowy Chime"
+        },
+        {
+          "id": 19023,
+          "name": "Snowy Lamp"
+        },
+        {
+          "id": 19024,
+          "name": "Google Cottage"
+        },
+        {
+          "id": 19025,
+          "name": "FF Statue"
+        },
+        {
+          "id": 19026,
+          "name": "FF Gloo Wall"
+        },
+        {
+          "id": 19027,
+          "name": "FF Mystery Box"
+        },
+        {
+          "id": 19028,
+          "name": "FF Parachute"
+        },
+        {
+          "id": 19029,
+          "name": "Rainbow Gazebo"
+        },
+        {
+          "id": 19030,
+          "name": "Crystal Cart"
+        },
+        {
+          "id": 19031,
+          "name": "Crystal Wheel"
+        },
+        {
+          "id": 19032,
+          "name": "Wicker Hanging Chair"
+        },
+        {
+          "id": 19033,
+          "name": "Garden Growth Card"
+        },
+        {
+          "id": 19034,
+          "name": "Garden Shield Card"
+        },
+        {
+          "id": 19035,
+          "name": "Garden Cottage Upgrade Card"
+        },
+        {
+          "id": 19036,
+          "name": "Garden Cottage Fence"
+        },
+        {
+          "id": 93012,
+          "name": "Tech Equipment - Gloo Wall"
+        },
+        {
+          "id": 92561,
+          "name": "Supply Shop"
+        },
+        {
+          "id": 92562,
+          "name": "Pickup Probe"
+        },
+        {
+          "id": 120056,
+          "name": "Teleport Rift"
+        },
+        {
+          "id": 121056,
+          "name": "Teleport Rift"
+        },
+        {
+          "id": 97093,
+          "name": "Dash Surge"
+        },
+        {
+          "id": 97081,
+          "name": "Dash Surge (1 Use)"
+        },
+        {
+          "id": 97082,
+          "name": "Dash Surge"
+        },
+        {
+          "id": 97094,
+          "name": "Enhanced Dash"
+        },
+        {
+          "id": 97083,
+          "name": "Enhanced Dash (1 Use)"
+        },
+        {
+          "id": 97084,
+          "name": "Enhanced Dash"
+        },
+        {
+          "id": 97095,
+          "name": "Stealth Surge"
+        },
+        {
+          "id": 97085,
+          "name": "Stealth Surge (1 Use)"
+        },
+        {
+          "id": 97086,
+          "name": "Stealth Surge"
+        },
+        {
+          "id": 97096,
+          "name": "Stealth Radar"
+        },
+        {
+          "id": 97087,
+          "name": "Stealth Radar (1 Use)"
+        },
+        {
+          "id": 97088,
+          "name": "Stealth Radar"
+        },
+        {
+          "id": 97097,
+          "name": "Rhythm Boost"
+        },
+        {
+          "id": 97089,
+          "name": "Rhythm Boost (1 Use)"
+        },
+        {
+          "id": 97090,
+          "name": "Rhythm Boost"
+        },
+        {
+          "id": 97098,
+          "name": "Shield"
+        },
+        {
+          "id": 97099,
+          "name": "Skill Card"
+        },
+        {
+          "id": 97100,
+          "name": "Skill Card"
+        },
+        {
+          "id": 97101,
+          "name": "Berserk Speed (1 Use)"
+        },
+        {
+          "id": 97102,
+          "name": "Berserk Speed"
+        },
+        {
+          "id": 97103,
+          "name": "Berserk Sense (1 Use)"
+        },
+        {
+          "id": 97104,
+          "name": "Berserk Sense"
+        },
+        {
+          "id": 97091,
+          "name": "Shield (1 Use)"
+        },
+        {
+          "id": 97092,
+          "name": "Shield"
         }
       ]
     }
