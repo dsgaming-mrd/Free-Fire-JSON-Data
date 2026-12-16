@@ -4690,23 +4690,23 @@
         },
         {
           "id": 646,
-          "name": "Explosive Note (1 Use)"
+          "name": "Explosive Note"
         },
         {
           "id": 648,
-          "name": "Superstar (1 Use)"
+          "name": "Superstar"
         },
         {
           "id": 649,
-          "name": "Music Launch Pad (1 Use)"
+          "name": "Music Launch Pad"
         },
         {
           "id": 650,
-          "name": "Music Launch Pad (3 Uses)"
+          "name": "Music Launch Pad"
         },
         {
           "id": 651,
-          "name": "Explosive Note (3 Uses)"
+          "name": "Explosive Note"
         },
         {
           "id": 706,
@@ -7246,11 +7246,11 @@
         },
         {
           "id": 88801,
-          "name": "Skill: Awakened Alok (1 Use)"
+          "name": "Skill: Awakened Alok"
         },
         {
           "id": 88802,
-          "name": "Skill: Awakened Alok (3 Uses)"
+          "name": "Skill: Awakened Alok"
         },
         {
           "id": 88803,
@@ -7258,11 +7258,11 @@
         },
         {
           "id": 88804,
-          "name": "Skill: Koda (1 Use)"
+          "name": "Skill: Koda"
         },
         {
           "id": 88805,
-          "name": "Skill: Koda (3 Uses)"
+          "name": "Skill: Koda"
         },
         {
           "id": 88806,
@@ -7270,11 +7270,11 @@
         },
         {
           "id": 88807,
-          "name": "Skill: Morse (1 Use)"
+          "name": "Skill: Morse"
         },
         {
           "id": 88808,
-          "name": "Skill: Morse (3 Uses)"
+          "name": "Skill: Morse"
         },
         {
           "id": 88809,
@@ -7282,11 +7282,11 @@
         },
         {
           "id": 88810,
-          "name": "Skill: Wukong (1 Use)"
+          "name": "Skill: Wukong"
         },
         {
           "id": 88811,
-          "name": "Skill: Wukong (3 Uses)"
+          "name": "Skill: Wukong"
         },
         {
           "id": 88812,
@@ -7294,11 +7294,11 @@
         },
         {
           "id": 88813,
-          "name": "Skill: Chrono (1 Use)"
+          "name": "Skill: Chrono"
         },
         {
           "id": 88814,
-          "name": "Skill: Chrono (3 Uses)"
+          "name": "Skill: Chrono"
         },
         {
           "id": 88815,
@@ -7306,11 +7306,11 @@
         },
         {
           "id": 88816,
-          "name": "Skill: Skyler (1 Use)"
+          "name": "Skill: Skyler"
         },
         {
           "id": 88817,
-          "name": "Skill: Skyler (3 Uses)"
+          "name": "Skill: Skyler"
         },
         {
           "id": 88818,
@@ -7318,11 +7318,11 @@
         },
         {
           "id": 88819,
-          "name": "Skill: Homer (1 Use)"
+          "name": "Skill: Homer"
         },
         {
           "id": 88820,
-          "name": "Skill: Homer (3 Uses)"
+          "name": "Skill: Homer"
         },
         {
           "id": 88821,
@@ -7330,11 +7330,11 @@
         },
         {
           "id": 88822,
-          "name": "Skill: Kassie (1 Use)"
+          "name": "Skill: Kassie"
         },
         {
           "id": 88823,
-          "name": "Skill: Kassie (3 Uses)"
+          "name": "Skill: Kassie"
         },
         {
           "id": 88824,
@@ -7342,11 +7342,11 @@
         },
         {
           "id": 88825,
-          "name": "Skill: Oscar (1 Use)"
+          "name": "Skill: Oscar"
         },
         {
           "id": 88826,
-          "name": "Skill: Oscar (3 Uses)"
+          "name": "Skill: Oscar"
         },
         {
           "id": 88827,
@@ -7426,147 +7426,147 @@
         },
         {
           "id": 91001,
-          "name": "Skill: Wukong (1 Use)"
+          "name": "Skill: Wukong"
         },
         {
           "id": 91002,
-          "name": "Skill: A124 (1 Use)"
+          "name": "Skill: A124"
         },
         {
           "id": 91003,
-          "name": "Skill: Awakened Alok (1 Use)"
+          "name": "Skill: Awakened Alok"
         },
         {
           "id": 91004,
-          "name": "Skill: Steffie (1 Use)"
+          "name": "Skill: Steffie"
         },
         {
           "id": 91005,
-          "name": "Skill: Clu (1 Use)"
+          "name": "Skill: Clu"
         },
         {
           "id": 91006,
-          "name": "Skill Card (1 Use)"
+          "name": "Skill Card"
         },
         {
           "id": 91007,
-          "name": "Skill: Chrono (1 Use)"
+          "name": "Skill: Chrono"
         },
         {
           "id": 91008,
-          "name": "Skill: Skyler (1 Use)"
+          "name": "Skill: Skyler"
         },
         {
           "id": 91009,
-          "name": "Skill: Xayne (1 Use)"
+          "name": "Skill: Xayne"
         },
         {
           "id": 91010,
-          "name": "Skill: Dimitri (1 Use)"
+          "name": "Skill: Dimitri"
         },
         {
           "id": 91011,
-          "name": "Skill: Kenta (1 Use)"
+          "name": "Skill: Kenta"
         },
         {
           "id": 91012,
-          "name": "Skill: Homer (1 Use)"
+          "name": "Skill: Homer"
         },
         {
           "id": 91013,
-          "name": "Skill: Iris (1 Use)"
+          "name": "Skill: Iris"
         },
         {
           "id": 91014,
-          "name": "Skill: Tatsuya (1 Use)"
+          "name": "Skill: Tatsuya"
         },
         {
           "id": 91015,
-          "name": "Skill: Santino (1 Use)"
+          "name": "Skill: Santino"
         },
         {
           "id": 91016,
-          "name": "Skill: Orion (1 Use)"
+          "name": "Skill: Orion"
         },
         {
           "id": 91017,
-          "name": "Skill: Ignis (1 Use)"
+          "name": "Skill: Ignis"
         },
         {
           "id": 91018,
-          "name": "Skill: Ryden (1 Use)"
+          "name": "Skill: Ryden"
         },
         {
           "id": 91019,
-          "name": "Skill: Wukong (3 Uses)"
+          "name": "Skill: Wukong"
         },
         {
           "id": 91020,
-          "name": "Skill: A124 (3 Uses)"
+          "name": "Skill: A124"
         },
         {
           "id": 91021,
-          "name": "Skill: Awakened Alok (3 Uses)"
+          "name": "Skill: Awakened Alok"
         },
         {
           "id": 91022,
-          "name": "Skill: Steffie (3 Uses)"
+          "name": "Skill: Steffie"
         },
         {
           "id": 91023,
-          "name": "Skill: Clu (3 Uses)"
+          "name": "Skill: Clu"
         },
         {
           "id": 91024,
-          "name": "Skill Card (3 Uses)"
+          "name": "Skill Card"
         },
         {
           "id": 91025,
-          "name": "Skill: Chrono (3 Uses)"
+          "name": "Skill: Chrono"
         },
         {
           "id": 91026,
-          "name": "Skill: Skyler (3 Uses)"
+          "name": "Skill: Skyler"
         },
         {
           "id": 91027,
-          "name": "Skill: Xayne (3 Uses)"
+          "name": "Skill: Xayne"
         },
         {
           "id": 91028,
-          "name": "Skill: Dimitri (3 Uses)"
+          "name": "Skill: Dimitri"
         },
         {
           "id": 91029,
-          "name": "Skill: Kenta (3 Uses)"
+          "name": "Skill: Kenta"
         },
         {
           "id": 91030,
-          "name": "Skill: Homer (3 Uses)"
+          "name": "Skill: Homer"
         },
         {
           "id": 91031,
-          "name": "Skill: Iris (3 Uses)"
+          "name": "Skill: Iris"
         },
         {
           "id": 91032,
-          "name": "Skill: Tatsuya (3 Uses)"
+          "name": "Skill: Tatsuya"
         },
         {
           "id": 91033,
-          "name": "Skill: Santino (3 Uses)"
+          "name": "Skill: Santino"
         },
         {
           "id": 91034,
-          "name": "Skill: Orion (3 Uses)"
+          "name": "Skill: Orion"
         },
         {
           "id": 91035,
-          "name": "Skill: Ignis (3 Uses)"
+          "name": "Skill: Ignis"
         },
         {
           "id": 91036,
-          "name": "Skill: Ryden (3 Uses)"
+          "name": "Skill: Ryden"
         },
         {
           "id": 91037,
@@ -7642,11 +7642,11 @@
         },
         {
           "id": 91055,
-          "name": "Skill: Koda (1 Use)"
+          "name": "Skill: Koda"
         },
         {
           "id": 91056,
-          "name": "Skill: Koda (3 Uses)"
+          "name": "Skill: Koda"
         },
         {
           "id": 91057,
@@ -7654,11 +7654,11 @@
         },
         {
           "id": 91058,
-          "name": "Skill: Kassie (1 Use)"
+          "name": "Skill: Kassie"
         },
         {
           "id": 91059,
-          "name": "Skill: Kassie (3 Uses)"
+          "name": "Skill: Kassie"
         },
         {
           "id": 91060,
@@ -7666,11 +7666,11 @@
         },
         {
           "id": 91061,
-          "name": "Skill: Oscar (1 Use)"
+          "name": "Skill: Oscar"
         },
         {
           "id": 91062,
-          "name": "Skill: Oscar (3 Uses)"
+          "name": "Skill: Oscar"
         },
         {
           "id": 91063,
@@ -7678,11 +7678,11 @@
         },
         {
           "id": 91064,
-          "name": "Skill: Nero (1 Use)"
+          "name": "Skill: Nero"
         },
         {
           "id": 91065,
-          "name": "Skill: Nero (3 Uses)"
+          "name": "Skill: Nero"
         },
         {
           "id": 91066,
@@ -7690,11 +7690,11 @@
         },
         {
           "id": 91067,
-          "name": "Skill: Morse (1 Use)"
+          "name": "Skill: Morse"
         },
         {
           "id": 91068,
-          "name": "Skill: Morse (3 Uses)"
+          "name": "Skill: Morse"
         },
         {
           "id": 91069,
@@ -7702,11 +7702,11 @@
         },
         {
           "id": 91200,
-          "name": "Teleport Portal (1 Use)"
+          "name": "Teleport Portal"
         },
         {
           "id": 92001,
-          "name": "Portable Launch Pad (1 Use)"
+          "name": "Portable Launch Pad"
         },
         {
           "id": 92002,
@@ -7714,15 +7714,15 @@
         },
         {
           "id": 92101,
-          "name": "Mini Drone (1 Use)"
+          "name": "Mini Drone"
         },
         {
           "id": 92102,
-          "name": "Heal UAV (1 Use)"
+          "name": "Heal UAV"
         },
         {
           "id": 92103,
-          "name": "Heal UAV (1 Use)"
+          "name": "Heal UAV"
         },
         {
           "id": 92104,
@@ -7734,7 +7734,7 @@
         },
         {
           "id": 92106,
-          "name": "Heal UAV (1 Use)"
+          "name": "Heal UAV"
         },
         {
           "id": 92107,
@@ -7746,11 +7746,11 @@
         },
         {
           "id": 92109,
-          "name": "Gloo Durability UAV (1 Use)"
+          "name": "Gloo Durability UAV"
         },
         {
           "id": 92110,
-          "name": "Gloo Durability UAV (1 Use)"
+          "name": "Gloo Durability UAV"
         },
         {
           "id": 92111,
@@ -7798,11 +7798,11 @@
         },
         {
           "id": 92208,
-          "name": "Fighter Airdrop (1 Use)"
+          "name": "Fighter Airdrop"
         },
         {
           "id": 93001,
-          "name": "Supply Airdrop (1 Use)"
+          "name": "Supply Airdrop"
         },
         {
           "id": 93002,
@@ -7818,7 +7818,7 @@
         },
         {
           "id": 93005,
-          "name": "Recovery Kit (1 Use)"
+          "name": "Recovery Kit"
         },
         {
           "id": 93006,
@@ -7826,7 +7826,7 @@
         },
         {
           "id": 93007,
-          "name": "Mini Turret (1 Use)"
+          "name": "Mini Turret"
         },
         {
           "id": 93008,
@@ -7874,11 +7874,11 @@
         },
         {
           "id": 97001,
-          "name": "Decoy (1 Use)"
+          "name": "Decoy"
         },
         {
           "id": 97002,
-          "name": "Decoy (3 Uses)"
+          "name": "Decoy"
         },
         {
           "id": 97003,
@@ -7886,11 +7886,11 @@
         },
         {
           "id": 97004,
-          "name": "Clone (1 Use)"
+          "name": "Clone"
         },
         {
           "id": 97005,
-          "name": "Clone (3 Uses)"
+          "name": "Clone"
         },
         {
           "id": 97006,
@@ -7898,11 +7898,11 @@
         },
         {
           "id": 97007,
-          "name": "Pursuit (1 Use)"
+          "name": "Pursuit"
         },
         {
           "id": 97008,
-          "name": "Pursuit (3 Uses)"
+          "name": "Pursuit"
         },
         {
           "id": 97009,
@@ -7910,11 +7910,11 @@
         },
         {
           "id": 97010,
-          "name": "Surge (1 Use)"
+          "name": "Surge"
         },
         {
           "id": 97011,
-          "name": "Surge (3 Uses)"
+          "name": "Surge"
         },
         {
           "id": 97012,
@@ -7922,11 +7922,11 @@
         },
         {
           "id": 97013,
-          "name": "Mobile Force Field (1 Use)"
+          "name": "Mobile Force Field"
         },
         {
           "id": 97014,
-          "name": "Mobile Force Field (3 Uses)"
+          "name": "Mobile Force Field"
         },
         {
           "id": 97015,
@@ -7934,11 +7934,11 @@
         },
         {
           "id": 97016,
-          "name": "Cover Force Field (1 Use)"
+          "name": "Cover Force Field"
         },
         {
           "id": 97017,
-          "name": "Cover Force Field (3 Uses)"
+          "name": "Cover Force Field"
         },
         {
           "id": 97018,
@@ -7946,11 +7946,11 @@
         },
         {
           "id": 97019,
-          "name": "Tracking Drone (1 Use)"
+          "name": "Tracking Drone"
         },
         {
           "id": 97020,
-          "name": "Tracking Drone (3 Uses)"
+          "name": "Tracking Drone"
         },
         {
           "id": 97021,
@@ -7958,11 +7958,11 @@
         },
         {
           "id": 97022,
-          "name": "Drone Hoverboard (1 Use)"
+          "name": "Drone Hoverboard"
         },
         {
           "id": 97023,
-          "name": "Drone Hoverboard (3 Uses)"
+          "name": "Drone Hoverboard"
         },
         {
           "id": 97024,
@@ -7970,11 +7970,11 @@
         },
         {
           "id": 97025,
-          "name": "Focused Link (1 Use)"
+          "name": "Focused Link"
         },
         {
           "id": 97026,
-          "name": "Focused Link (3 Uses)"
+          "name": "Focused Link"
         },
         {
           "id": 97027,
@@ -7982,11 +7982,11 @@
         },
         {
           "id": 97028,
-          "name": "Mini Kassie (1 Use)"
+          "name": "Mini Kassie"
         },
         {
           "id": 97029,
-          "name": "Mini Kassie (3 Uses)"
+          "name": "Mini Kassie"
         },
         {
           "id": 97030,
@@ -7994,11 +7994,11 @@
         },
         {
           "id": 97031,
-          "name": "Phantom Assault (1 Use)"
+          "name": "Phantom Assault"
         },
         {
           "id": 97032,
-          "name": "Phantom Assault (3 Uses)"
+          "name": "Phantom Assault"
         },
         {
           "id": 97033,
@@ -8006,11 +8006,11 @@
         },
         {
           "id": 97034,
-          "name": "Sustained Assault (1 Use)"
+          "name": "Sustained Assault"
         },
         {
           "id": 97035,
-          "name": "Sustained Assault (3 Uses)"
+          "name": "Sustained Assault"
         },
         {
           "id": 97036,
@@ -8018,11 +8018,11 @@
         },
         {
           "id": 97037,
-          "name": "Speed Boost (1 Use)"
+          "name": "Speed Boost"
         },
         {
           "id": 97038,
-          "name": "Speed Boost (3 Uses)"
+          "name": "Speed Boost"
         },
         {
           "id": 97039,
@@ -8030,11 +8030,11 @@
         },
         {
           "id": 97040,
-          "name": "Heal (1 Use)"
+          "name": "Heal"
         },
         {
           "id": 97041,
-          "name": "Heal (3 Uses)"
+          "name": "Heal"
         },
         {
           "id": 97042,
@@ -8042,11 +8042,11 @@
         },
         {
           "id": 97043,
-          "name": "Mark (1 Use)"
+          "name": "Mark"
         },
         {
           "id": 97044,
-          "name": "Mark (3 Uses)"
+          "name": "Mark"
         },
         {
           "id": 97045,
@@ -8054,11 +8054,11 @@
         },
         {
           "id": 97046,
-          "name": "Damage Boost (1 Use)"
+          "name": "Damage Boost"
         },
         {
           "id": 97047,
-          "name": "Damage Boost (3 Uses)"
+          "name": "Damage Boost"
         },
         {
           "id": 97048,
@@ -8130,11 +8130,11 @@
         },
         {
           "id": 97065,
-          "name": "Hunter Spider (1 Use)"
+          "name": "Hunter Spider"
         },
         {
           "id": 97066,
-          "name": "Hunter Spider (3 Uses)"
+          "name": "Hunter Spider"
         },
         {
           "id": 97067,
@@ -8142,11 +8142,11 @@
         },
         {
           "id": 97068,
-          "name": "Spider Trap (1 Use)"
+          "name": "Spider Trap"
         },
         {
           "id": 97069,
-          "name": "Spider Trap (3 Uses)"
+          "name": "Spider Trap"
         },
         {
           "id": 97070,
@@ -8154,11 +8154,11 @@
         },
         {
           "id": 97071,
-          "name": "Frost Shatter (1 Use)"
+          "name": "Frost Shatter"
         },
         {
           "id": 97072,
-          "name": "Frost Shatter (3 Uses)"
+          "name": "Frost Shatter"
         },
         {
           "id": 97073,
@@ -8166,11 +8166,11 @@
         },
         {
           "id": 97074,
-          "name": "Frost Echo (1 Use)"
+          "name": "Frost Echo"
         },
         {
           "id": 97075,
-          "name": "Frost Echo (3 Uses)"
+          "name": "Frost Echo"
         },
         {
           "id": 97076,
@@ -8338,31 +8338,31 @@
         },
         {
           "id": 121021,
-          "name": "Rasengan (1 Use)"
+          "name": "Rasengan"
         },
         {
           "id": 121022,
-          "name": "Chidori (1 Use)"
+          "name": "Chidori"
         },
         {
           "id": 121023,
-          "name": "Cherry Blossom Impact (1 Use)"
+          "name": "Cherry Blossom Impact"
         },
         {
           "id": 121024,
-          "name": "Fire Style: Fireball (1 Use)"
+          "name": "Fire Style: Fireball"
         },
         {
           "id": 121025,
-          "name": "Water Style: Water Dragon (1 Use)"
+          "name": "Water Style: Water Dragon"
         },
         {
           "id": 121026,
-          "name": "Wind Style: Great Breakthrough (1 Use)"
+          "name": "Wind Style: Great Breakthrough"
         },
         {
           "id": 121027,
-          "name": "Eight Trigrams Palm Rotation (1 Use)"
+          "name": "Eight Trigrams Palm Rotation"
         },
         {
           "id": 121028,
@@ -8374,47 +8374,47 @@
         },
         {
           "id": 122000,
-          "name": "Dance of the Shikigami (1 Use)"
+          "name": "Dance of the Shikigami"
         },
         {
           "id": 122001,
-          "name": "Amaterasu (1 Use)"
+          "name": "Amaterasu"
         },
         {
           "id": 122002,
-          "name": "Explosive Clay (1 Use)"
+          "name": "Explosive Clay"
         },
         {
           "id": 122003,
-          "name": "Universal Pull (1 Use)"
+          "name": "Universal Pull"
         },
         {
           "id": 122005,
-          "name": "Sharingan (1 Use)"
+          "name": "Sharingan"
         },
         {
           "id": 122006,
-          "name": "Cursed Technique: Possession (1 Use)"
+          "name": "Cursed Technique: Possession"
         },
         {
           "id": 122007,
-          "name": "Shadow Possession Jutsu (1 Use)"
+          "name": "Shadow Possession Jutsu"
         },
         {
           "id": 122009,
-          "name": "Paper Shuriken Jutsu (1 Use)"
+          "name": "Paper Shuriken Jutsu"
         },
         {
           "id": 122013,
-          "name": "Minato's Kunai (1 Use)"
+          "name": "Minato's Kunai"
         },
         {
           "id": 122014,
-          "name": "Summon Katsuyu (1 Use)"
+          "name": "Summon Katsuyu"
         },
         {
           "id": 122102,
-          "name": "Explosive Clay Bird (1 Use)"
+          "name": "Explosive Clay Bird"
         },
         {
           "id": 124000,
@@ -8510,23 +8510,23 @@
         },
         {
           "id": 132000,
-          "name": "Hollow Technique: Purple (1 Use)"
+          "name": "Hollow Technique: Purple"
         },
         {
           "id": 132001,
-          "name": "Infinite Void (1 Use)"
+          "name": "Infinite Void"
         },
         {
           "id": 132002,
-          "name": "Malevolent Shrine (1 Use)"
+          "name": "Malevolent Shrine"
         },
         {
           "id": 132003,
-          "name": "Ember Insect (1 Use)"
+          "name": "Ember Insect"
         },
         {
           "id": 132004,
-          "name": "Divergent Fist (1 Use)"
+          "name": "Divergent Fist"
         },
         {
           "id": 151301,
@@ -8610,7 +8610,7 @@
         },
         {
           "id": 122030,
-          "name": "Rasenshuriken (1 Use)"
+          "name": "Rasenshuriken"
         },
         {
           "id": 120100,
@@ -8622,7 +8622,7 @@
         },
         {
           "id": 122100,
-          "name": "Dance of the Shikigami (1 Use)"
+          "name": "Dance of the Shikigami"
         },
         {
           "id": 120200,
@@ -8634,7 +8634,7 @@
         },
         {
           "id": 122200,
-          "name": "Dance of the Shikigami (1 Use)"
+          "name": "Dance of the Shikigami"
         },
         {
           "id": 120101,
@@ -8646,7 +8646,7 @@
         },
         {
           "id": 122101,
-          "name": "Amaterasu (1 Use)"
+          "name": "Amaterasu"
         },
         {
           "id": 120201,
@@ -8658,7 +8658,7 @@
         },
         {
           "id": 122201,
-          "name": "Amaterasu (1 Use)"
+          "name": "Amaterasu"
         },
         {
           "id": 120112,
@@ -8670,7 +8670,7 @@
         },
         {
           "id": 122112,
-          "name": "Explosive Clay (1 Use)"
+          "name": "Explosive Clay"
         },
         {
           "id": 120212,
@@ -8682,7 +8682,7 @@
         },
         {
           "id": 122212,
-          "name": "Explosive Clay (1 Use)"
+          "name": "Explosive Clay"
         },
         {
           "id": 120103,
@@ -8694,7 +8694,7 @@
         },
         {
           "id": 122103,
-          "name": "Universal Pull (1 Use)"
+          "name": "Universal Pull"
         },
         {
           "id": 120203,
@@ -8706,7 +8706,7 @@
         },
         {
           "id": 122203,
-          "name": "Universal Pull (1 Use)"
+          "name": "Universal Pull"
         },
         {
           "id": 120104,
@@ -8718,7 +8718,7 @@
         },
         {
           "id": 122104,
-          "name": "Water Style: Shark Bite (1 Use)"
+          "name": "Water Style: Shark Bite"
         },
         {
           "id": 120204,
@@ -8730,7 +8730,7 @@
         },
         {
           "id": 122204,
-          "name": "Water Style: Shark Bite (1 Use)"
+          "name": "Water Style: Shark Bite"
         },
         {
           "id": 19017,
@@ -8838,7 +8838,7 @@
         },
         {
           "id": 97081,
-          "name": "Dash Surge (1 Use)"
+          "name": "Dash Surge"
         },
         {
           "id": 97082,
@@ -8850,7 +8850,7 @@
         },
         {
           "id": 97083,
-          "name": "Enhanced Dash (1 Use)"
+          "name": "Enhanced Dash"
         },
         {
           "id": 97084,
@@ -8862,7 +8862,7 @@
         },
         {
           "id": 97085,
-          "name": "Stealth Surge (1 Use)"
+          "name": "Stealth Surge"
         },
         {
           "id": 97086,
@@ -8874,7 +8874,7 @@
         },
         {
           "id": 97087,
-          "name": "Stealth Radar (1 Use)"
+          "name": "Stealth Radar"
         },
         {
           "id": 97088,
@@ -8886,7 +8886,7 @@
         },
         {
           "id": 97089,
-          "name": "Rhythm Boost (1 Use)"
+          "name": "Rhythm Boost"
         },
         {
           "id": 97090,
@@ -8906,7 +8906,7 @@
         },
         {
           "id": 97101,
-          "name": "Berserk Speed (1 Use)"
+          "name": "Berserk Speed"
         },
         {
           "id": 97102,
@@ -8914,7 +8914,7 @@
         },
         {
           "id": 97103,
-          "name": "Berserk Sense (1 Use)"
+          "name": "Berserk Sense"
         },
         {
           "id": 97104,
@@ -8922,7 +8922,7 @@
         },
         {
           "id": 97091,
-          "name": "Shield (1 Use)"
+          "name": "Shield"
         },
         {
           "id": 97092,
